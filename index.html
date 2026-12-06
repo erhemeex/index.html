@@ -10,7 +10,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a0b0e">
-<title>CS2 Captain Draft PRO+</title>
+<title>CS Draft PRO</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>
 :root{--bg:#0a0b0e;--p:#13151a;--p2:#1b1e26;--b:#272b35;--t:#eceef3;--m:#8a92a3;--o:#ff7a1a;--bl:#2f8cff;color-scheme:dark}
 *{box-sizing:border-box;margin:0}
@@ -277,5 +279,6 @@ function render(){const ph=S.phase,i={setup:0,dice:1,draft:2,done:2,tdice:3,maps
   $('#mc').textContent=M.length;$('#app').innerHTML=view==='hist'?mhistHTML():h;const hs=$('#hist');if(hs)hs.scrollTop=hs.scrollHeight}
 render();
 </script>
+<script src="extras_1.js"></script>
 </body>
 </html>
